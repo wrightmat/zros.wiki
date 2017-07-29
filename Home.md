@@ -5,13 +5,13 @@ The game will take place between Skyward Sword and Minish Cap, very soon after t
 
 ### Elemental collection
 * Fire elemental - [Goron](https://github.com/wrightmat/zros/wiki/Gorons) Sapphire (red)
-* Earth elemental - Subrosian Amethyst (purple)
-* Wind elemental - Rito Diamond (white)
-* Water elemental - Zora Sapphire (blue)
-* Forest elemental - Korok Emerald (green)
-* Shadow elemental - Sheikah Opal (grey)
-* Spirit elemental - Gerudo Topaz (yellow)
-* Light elemental - Hylian Amber (orange)
+* Earth elemental - [Subrosian](https://github.com/wrightmat/zros/wiki/Subrosians) Amethyst (purple)
+* Wind elemental - [Rito](https://github.com/wrightmat/zros/wiki/Rito) Diamond (white)
+* Water elemental - [Zora](https://github.com/wrightmat/zros/wiki/Zora) Sapphire (blue)
+* Forest elemental - [Korok](https://github.com/wrightmat/zros/wiki/Koroks) Emerald (green)
+* Shadow elemental - [Sheikah](https://github.com/wrightmat/zros/wiki/Sheikah) Opal (grey)
+* Spirit elemental - [Gerudo](https://github.com/wrightmat/zros/wiki/Gerudo) Topaz (yellow)
+* Light elemental - [Hylian](https://github.com/wrightmat/zros/wiki/Hylians) Amber (orange)
 
 
 ### Menus
