@@ -13,3 +13,16 @@
   * No Hyrule Castle yet at this time - that was built after the Temple of Time
 
 ### Story Progression
+* Start in Hylia Settlement, the layout of which encourages the player to go north through the entire settlement and to the Sheikah Village.
+  * Bridge on south road will have a fairly substantial toll, discouraging exploring until later.
+  * Bridge on east road will require a side quest for the Miller before he lets you pass.
+  * North road will be totally clear.
+* Next is the Sheikah Village, where the rumors of the Interlopers is spreading.
+* Further north is Eldin Volcano where the intended first dungeon is.
+* Then just south of that in the same area is the Earth Dungeon (potential quest name: Mystery of the Mogma)
+* East of these areas is the Skyview Temple, which leads to the Sky and the Wind Temple. Potential return to Sheikah Village on the way?
+* South of this is Zora's Domain and the Water Temple.
+* Further south is the Korok Woods, Lost Woods, and the Hylian Garrison (Forest Temple).
+* Return to the Sheikah Village for the Shadow Temple.
+* West of this is the Gerudo Desert and the Temple of Time.
+* Finally, the Statue of the Goddess in the center of Hyrule houses the final element.
