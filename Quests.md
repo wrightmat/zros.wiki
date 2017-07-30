@@ -10,5 +10,7 @@
   * Great Fairy of Wisdom: collect Blessed Butterflies (Eldin region)
   * Great Fairy of Magic: collect Skyloft Mantises (Sky region)
 
-### Quest Names
+### Main Quest Names
 * Mystery of the Mogma: Discover what happened to the Mogma in the Eldin region and who these cloaked figures are (Earth Temple quest).
+
+### Side Quest Names
