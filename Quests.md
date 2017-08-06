@@ -12,5 +12,6 @@
 
 ### Main Quest Names
 * Mystery of the Mogma: Discover what happened to the Mogma in the Eldin region and who these cloaked figures are (Earth Temple quest).
+* Sheikah Secrets: You discover a secret from someone in the world the you're not supposed to tell to another character. Whether you do or not can change the story. This could be repeated multiple times.
 
 ### Side Quest Names
