@@ -12,15 +12,16 @@ The Hylians are one of the smallest races on the Surface at the time of the Era 
 * Surrounding land separated into three fields - one lays fallow (Din's field), one houses spring crops (Farore's field), and one houses winter crops (Nayru's field) - rotated every year.
 * Small nearby marsh (home of witch/potion maker) and local woods also serve the village.
 * Population/Households:
-  * Lord and Wife, with Knight living in manor
-  * Priest Shopkeeper
-  * Virgator and Innkeeper
-  * Miller, Baker, and child
-  * Farmer-Nayru, Shepherd, and child
-  * Farmer-Farore and Rancher
-  * Farmer-Din, Baliff, and child
-  * Groundskeeper and Lumberjack
-  * Potion Maker
-  * Link
+  * Lord Torgaz and Wife Zelda, with Knight Meduhi living in manor
+  * Priest (wife) and Shopkeeper (husband)
+  * Virgator Jhoro (husband) and Innkeeper (wife)
+  * Miller Aerla (wife), Baker Burlon (husband), and child (female)
+  * Farmer Nancy (wife), Shepherd (husband), and child (male)
+  * Farmer Fran (single woman)
+  * Farmer Diane (wife), Magistrate (husband)
+  * Rancher Lonnie (single woman)
+  * Groundskeeper (wife) and Lumberjack (husband)
+  * Potion Maker (single woman)
+  * Hero Link
 
 ### Statue of the Goddess
