@@ -21,7 +21,7 @@ The Hylians are one of the smallest races on the Surface at the time of the Era 
   * Farmer Diane (wife), Magistrate (husband)
   * Rancher Lonnie (single woman)
   * Groundskeeper (wife) and Lumberjack (husband)
-  * Witch/Potion Maker (single woman)
+  * Apothecary [Potion Maker] (single woman)
   * Hero Link
 
 ### Statue of the Goddess
