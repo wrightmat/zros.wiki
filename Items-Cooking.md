@@ -1,4 +1,4 @@
-# Cooking Effects
+### Cooking Effects
 The following prefixes will be used on collectible components or cooked items to indicate their effect.
 * "Hasty" or "Swift": Increased Speed
 * "Pure": Cure Poison
@@ -17,7 +17,7 @@ The following prefixes will be used on collectible components or cooked items to
 * "Brave": Temporarily Increase Magic
 * "Courageous": Magic Boost (white border around magic meter, Hero uses half magic)
 
-# Collectible Types (Sprites)
+### Collectible Types (Sprites)
 * Steak
 * Poultry
 * Salmon
@@ -34,4 +34,4 @@ The following prefixes will be used on collectible components or cooked items to
 * Apple
 * Rice
 
-# Cooked Foods
+### Cooked Foods
