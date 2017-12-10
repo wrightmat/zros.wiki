@@ -6,3 +6,4 @@ The beliefs of the Forest Spirits are summed up in one word - Deku - which means
 
 ### Hylian Garrison
 The forest elemental, the Korok Emerald has been stored for safe-keeping in the Garrison fort that was built by the Hylians in the deep woods.
+A few Forest Spirits have been stationed there to protect it in conjunction with the Hylians, and have taken a different form of children as to look more like the Hylians. They call this form "Kokiri" which means "children" in their language.
