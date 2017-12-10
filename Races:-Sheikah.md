@@ -19,6 +19,7 @@ The Sheikah are the shadow clan which established a village near the Goddess Sta
   * The "rikoka" district should be well adorned with large houses and a central building for the leader.
 * Population/Households
   * Eta: Leathermaker (wife), Baliff (husband), and son
+  * Eta: Empty house of the traveling merchant, Traiven
   * Quattra: Barkeep (single man)
   * Quattra: Actor (husband) and shopkeep (wife)
   * Quattra: Innkeep (husband), Bookstorekeep (wife), and daughter
