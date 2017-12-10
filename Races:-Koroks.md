@@ -4,3 +4,4 @@ The Spirits of the Forest, once known as Kikwi, have gone mostly into hiding sin
 
 
 ### Hylian Garrison
+The forest elemental, the Korok Emerald has been stored for safe-keeping in the Garrison fort that was built by the Hylians in the deep woods.
