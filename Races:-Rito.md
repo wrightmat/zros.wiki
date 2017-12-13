@@ -7,6 +7,7 @@ Being the only race in the skies at this time, and therefore closest to the gods
 The Rito Cosmology consists of the highest gods, those closest to the sky. At the top of the hierarchy are the Golden Goddesses, Din, Farore, and Nayru. Directly below them are the Deities of Light and Dark, Hylia and Demise. Then lower still are the elemental spirits (which served as Hylia's first sages, with her as the leader) - Levias (Wind), Eldin (Fire), Faron (Water), Lanayru (Spirit), Ghirahim (Shadow), Fi (Light).
 
 ### Rito Village
-
+The Rito Village is the primary location in the sky, near where Skyloft used to be located (now inaccessible). Their homes are simple and consist of straw roofs and basic nests inside for each resident. They do have a central meeting area.
 
 ### Wind Temple
+The former Skyview Temple is now known as the Wind Temple by the Rito - dedicated to their most resident diety, Levias. The temple is the only location now in the sky that the Rito will travel to, and it serves as the only entrance to the sky through the cloud barrier. The temple is a fairly tall tower that juts through the cloud barrier at a low point, so the sky can only be accessed after the tower has been climbed.
