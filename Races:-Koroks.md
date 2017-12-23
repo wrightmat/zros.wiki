@@ -9,3 +9,6 @@ The beliefs of the Forest Spirits are summed up in one word - Deku - which means
 The forest elemental, the Korok Emerald has been stored for safe-keeping in the Garrison fort that was built by the Hylians in the deep woods.
 
 A few Forest Spirits have been stationed there to protect it in conjunction with the Hylians, and have taken a different form of children as to look more like the Hylians. They call this form "Kokiri" which means "children" in their language.
+
+### Side Quests
+At one point, the Judgment Ceremony is held in the Great Tree's clearing. Outsiders are not allowed in the clearing at this time, so if the hero chooses to enter the clearing, they're punished. The hero will be brought in from the Deku Tree and judged to be guilty for trespassing during a sacred Ceremony, then forced by the Koroks (all the NPCs push him into the open mouth) to be imprisoned in the depths of the Great Tree. The hero must then escape and emerges just outside of the Hylian Garrison.
