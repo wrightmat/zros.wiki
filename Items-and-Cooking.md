@@ -37,3 +37,4 @@ Up to three ingredients can be selected from the Collectibles menu and cooked to
 * Grilled Veggies = Vegetable + Vegetable/Mushroom
 * Stew = Meat + Vegetable/Mushroom
 * Elixir = Monster Part + Monster Part
+* Potion = Monster Part + Anything Else
