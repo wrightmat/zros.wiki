@@ -30,6 +30,9 @@ The following prefixes will be used on collectible components or cooked items to
 ### Cooked Foods
 * Bread = Plant + Vegetable
 * Cake = Plant + Fruit
+* Seared Meat = Meat + Meat
 * Simmered Fruit = Fruit + Fruit
-* Grilled Veggies = Vegetable + Vegetable
-* Soup = Milk/Cheese/Egg + Carrot/Squash/Mushroom
+* Fried Mushrooms = Mushroom + Vegetable/Mushroom
+* Grilled Veggies = Vegetable + Vegetable/Mushroom
+* Stew = Meat + Vegetable/Mushroom
+* Elixir = Monster Part + Monster Part
