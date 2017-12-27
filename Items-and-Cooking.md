@@ -28,6 +28,7 @@ The following prefixes will be used on collectible components or cooked items to
 * Insects (Butterflies, Dragonflies, Mayflies, Beetles) - Not used in cooking, only for Great Fairies
 
 ### Cooked Foods
+Up to three ingredients can be selected from the Collectibles menu and cooked together. The resulting item is stored in a bottle, so the player has to have an empty bottle available.
 * Bread = Plant + Vegetable
 * Cake = Plant + Fruit
 * Seared Meat = Meat + Meat
