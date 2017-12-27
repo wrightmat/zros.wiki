@@ -19,26 +19,17 @@ The following prefixes will be used on collectible components or cooked items to
 * "Hylian" or other misc. prefixes: No effect (only increased number of hearts healed)
 
 ### Collectible Types (Sprites)
-* Steak
-* Poultry
-* Fish
-* Egg
-* Milk
-* Cheese
-* Seed
-* Nut
-* Carrot
-* Squash
-* Mushroom
-* Apple
-* Pear
-* Bananas
-* Grains
+* Meat / Fish (Steak, Poultry, Brave Porgy, Enduring Carp)
+* Mushrooms (Zapshroom, Chillshroom, Sunshroom, Hearty Truffle)
+* Plants (Hylian Wheat, Electric Saffina, Cool Saffina, Warm Saffina)
+* Vegetables (Swift Carrots, Enduring Pumpkins, Magical Beans, Wise Wildberries)
+* Fruits (Healing Apples, Energizing Apples, Powerful Bananas, Courageous Coconuts)
+* Monster Parts (Chu Jelly, Keese Wings, Lizalfos Tails, Monster Guts)
+* Insects (Butterflies, Dragonflies, Mayflies, Beetles) - Not used in cooking, only for Great Fairies
 
 ### Cooked Foods
-* Bread = Wheat/Nut/Seed + Dairy
-* Simmered Fruit = Apple/Pear/Bananas + Apple/Pear/Bananas
-* Grilled Veggies = Carrot/Squash/Mushroom + Carrot/Squash/Mushroom
+* Bread = Plant + Vegetable
+* Cake = Plant + Fruit
+* Simmered Fruit = Fruit + Fruit
+* Grilled Veggies = Vegetable + Vegetable
 * Soup = Milk/Cheese/Egg + Carrot/Squash/Mushroom
-* Cake = Milk/Cheese/Egg + Grains + Apple/Pear/Bananas
-* Seared Meat = Steak/Poultry/Fish + Steak/Poultry/Fish
