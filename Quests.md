@@ -13,5 +13,6 @@
 ### Main Quest Names
 * Mystery of the Mogma: Discover what happened to the Mogma in the Eldin region and who these cloaked figures are (Earth Temple quest).
 * Sheikah Secrets: You discover a secret from someone in the world the you're not supposed to tell to another character. Whether you do or not can change the story. This could be repeated multiple times.
+* Judgment Ceremony: The Koroks are holding a ceremony in the Great Tree's clearing. Outsiders are not allowed in the clearing at this time, so if the hero chooses to enter the clearing, they're punished. The hero will be brought in from the Deku Tree and judged to be guilty for trespassing during a sacred Ceremony, then forced by the Koroks (all the NPCs push him into the open mouth) to be imprisoned in the depths of the Great Tree. The hero must then escape and emerges just outside of the Hylian Garrison.
 
 ### Side Quest Names
