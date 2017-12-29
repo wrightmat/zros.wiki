@@ -5,10 +5,10 @@
 * Hunt down a special creature or creatures in different areas (safari)
 * A variety of expensive artifacts were stolen from the man who owns the Hylian Garrison, are now spread throughout the forest, and need to be returned
 * Creation of the Great Fairies? Bringing a bunch of smaller ones together like in Majora's Mask?
-  * Great Fairy of Power: collect Gerudo Dragonflies (Lanayru region)
-  * Great Fairy of Courage: collect Lomei Mayflies (Faron region)
-  * Great Fairy of Wisdom: collect Blessed Butterflies (Eldin region)
-  * Great Fairy of Magic: collect Skyloft Mantises (Sky region)
+  * Great Fairy of Power: collect Dragonflies (Lanayru region)
+  * Great Fairy of Courage: collect Mayflies (Faron region)
+  * Great Fairy of Wisdom: collect Butterflies (Eldin region)
+  * Great Fairy of Magic: collect Beetles (Sky region)
 
 ### Main Quest Names
 * Mystery of the Mogma: Discover what happened to the Mogma in the Eldin region and who these cloaked figures are (Earth Temple quest).
