@@ -26,3 +26,20 @@
 * Return to the Sheikah Village for the Shadow Temple.
 * West of this is the Gerudo Desert and the Temple of Time.
 * Finally, the Statue of the Goddess in the center of Hyrule houses the final element.
+
+### Elements (in increasing level of dungeon difficulty)
+* Fire - Goron Ruby (Red)
+* Earth - Subrosian Amethyst (Purple)
+* Wind - Rito Diamond (White)
+* Water - Zora Sapphire (Blue)
+* Forest - Korok Emerald (Green)
+* Shadow - Sheikah Opal (Grey)
+* Spirit - Gerudo Topaz (Yellow)
+* Light - Hylian Amber (Orange)
+
+## Swords
+* Fighters Sword - initial sword
+* White Sword (forged with Earth, Fire, Wind) - attack x2 on all enemies
+* Master Sword (forged with Fire, Water, Forest) - attack x3 on all enemies
+* Phantom Sword (forged with Shadow, Spirit, Earth) - attack x4 on light and magic enemies, attack x2 on others
+* Light Sword (forged with Light, Spirit, Wind) - attack x4 on dark and undead enemies, attack x2 on others
