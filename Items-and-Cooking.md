@@ -29,12 +29,12 @@ The following prefixes will be used on collectible components or cooked items to
 
 ### Cooked Foods
 Up to three ingredients can be selected from the Collectibles menu and cooked together. The resulting item is stored in a bottle, so the player has to have an empty bottle available.
-* Bread = Plant + Vegetable
-* Cake = Plant + Fruit
+* Elixir = Monster Part + Monster Part
 * Seared Meat = Meat + Meat
 * Simmered Fruit = Fruit + Fruit
-* Fried Mushrooms = Mushroom + Vegetable/Mushroom
-* Grilled Veggies = Vegetable + Vegetable/Mushroom
+* Fried Mushrooms = Mushroom + Mushroom
+* Grilled Veggies = Vegetable + Vegetable
+* Bread = Plant + Vegetable
+* Cake = Plant + Fruit
 * Stew = Meat + Vegetable/Mushroom
-* Elixir = Monster Part + Monster Part
 * Potion = Monster Part + Anything Else
