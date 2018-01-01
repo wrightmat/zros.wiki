@@ -6,7 +6,7 @@ The Spirits of the Forest are based on the ancient Celtic culture, which was com
 The beliefs of the Forest Spirits are summed up in one word - Deku - which means "Knowing [or Finding] the Tree” in their language. The center of their forest houses a very large and sentient tree, known as the Great Tree or Deku Tree (or sometimes both combined). Once a year the Spirits assemble at this sacred place, and all legal disputes are submitted to the judgment of the Deku Tree. The Spirits study ancient verse, natural philosophy, astronomy, and the lore of the gods. Their principal doctrine is that the Spirit never truly perishes and can be passed to a mortal body as required.
 
 ### Hylian Garrison
-The forest elemental, the Korok Emerald has been stored for safe-keeping in the Garrison fort that was built by the Hylians in the deep woods.
+The forest elemental, the Korok Emerald has been stored for safe-keeping in the Garrison fort that was built by the Hylians in the deep woods. The Garrison also serves as the home of the new Heroes Academy that was once present in Skyloft.
 
 A few Forest Spirits have been stationed there to protect it in conjunction with the Hylians, and have taken a different form of children as to look more like the Hylians. They call this form "Kokiri" which means "children" in their language.
 
