@@ -29,7 +29,7 @@ The Sheikah are the shadow clan which established a village near the Goddess Sta
   * Lakta: Lead Farmer Tatone and wife Katha
   * Rikoka: Leader Sheik Impa and Husband Utoh
   * Rikoka: Priest Maz Rin and Warrior Katosa (wife)
-  * Rikoka: Clerk/Scribe Shee Kai and Warrior Honica (wife)
+  * Rikoka: Clerk/Scribe Shee Mudora and Warrior Honica (wife)
 
 ### Shadow Temple
 
