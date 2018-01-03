@@ -17,7 +17,7 @@ The Sheikah are the shadow clan which established a village near the Goddess Sta
 * Population/Households
   * Eta: Leathermaker Korima (wife), Baliff Korbah (husband), and son Kaso
   * Telta: Barkeep Traiven (single man)
-  * Telta: Actor Katah (husband) and Shopkeep Rohta (wife)
+  * Telta: Actor Ketah (husband) and Shopkeep Rohta (wife)
   * Telta: Innkeep Mijah (husband), Bookstorekeep Namika (wife), and daughter Rota
   * Telta: Poet Venath (husband) and Fisherman Bosh (husband)
   * Telta: Blacksmith Jinn (husband), Clothesmaker Monya (wife), and son Kah
