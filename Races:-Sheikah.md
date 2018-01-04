@@ -25,7 +25,7 @@ The Sheikah are the shadow clan which established a village near the Goddess Sta
   * Telta: Jeweler Yota (single woman)
   * Telta: Chef Dagah (husband) and a Warrior Tawa (wife)
   * Lakta: Farmer Maag, wife Eliya, and daughter Daka
-  * Lakta: Farmer Kaya, husband Ishto, and son Soh
+  * Lakta: Farmer Kaya, husband Ishto, and son Joh
   * Lakta: Lead Farmer Tatone and wife Katha
   * Rikoka: Leader Sheik Impa and Husband Utoh
   * Rikoka: Priest Maz Rin and Warrior Katosa (wife)
