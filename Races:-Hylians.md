@@ -15,8 +15,8 @@ The Hylians are one of the smallest races on the Surface at the time of the Era 
   * Lord Torgaz Amerghin and Wife Zelda Amerghin, with Knight Meduhi living in manor
   * Priest Hilda (wife) and Shopkeeper Bilo (husband)
   * Virgator Jhoro Ehtern (husband) and Innkeeper Shaera (wife)
-  * Miller Aerla (wife), Baker Burlon (husband), and child (female)
-  * Farmer Nayla (wife) and child (male)
+  * Miller Aerla (wife), Baker Burlon (husband), and child Beth (female)
+  * Farmer Nayla (wife) and child Simon (male)
   * Farmer Fora (single woman)
   * Farmer Dannie (wife), Magistrate Talia (husband)
   * Rancher Lonnie (single woman)
