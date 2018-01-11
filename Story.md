@@ -9,14 +9,14 @@
 * The "Man Who Could See The Truth" (later Bongo Bongo) could play in somehow, possibly as the Sheikah leader who ends up being the final boss (if so, have at least two forms - one as a man and one as Bongo Bongo)
 * Sheikah eye and the triangles above it represent the Triforce as well their three pronged duty: protect the descendant of Hylia (Wisdom), seek out the Hero (Courage), and watch for Demise (Power). The tear was added after the Interloper event.
 * The Sacred Realm is on the Surface at this time, in the Statue of the Goddess from Skyloft (wherever it landed)
-  * Temple of Time is built near/over this temple after the events of the Era of Chaos, and it related to the Temple of Light in TP (which is in the Sacred Realm)
+  * Temple of Time is built near/over this temple after the events of the Era of Chaos (so after the game, but we should reference at least Rauru), and is related to the Temple of Light in TP (which is in the Sacred Realm)
   * No Hyrule Castle yet at this time - that was built after the Temple of Time
 
 ### Story Progression
-* Start in Hylia Settlement, the layout of which encourages the player to go north through the entire settlement and to the Sheikah Village.
-  * Bridge on south road will have a fairly substantial toll, discouraging exploring until later.
-  * Bridge on east road will require a side quest for the Miller before he lets you pass.
-  * North road will be totally clear.
+* Start in Hylia Settlement, the layout of which encourages the player to go north and then east through the entire settlement and to the Sheikah Village.
+  * North is the desert, which is harsh and barren at this point in the game.
+  * South is Lake Hylia and Korok Woods, which has little to do at this point.
+* On the way to Sheikah Village is the Statue of the Goddess in the Eastern Hylian Field. The hero is encouraged to enter here (by whom? NPCs in Sheikah Village could reference it? require a sword to advance to any other maps?) and the White Sword is found in a pedestal in the opening room. This is the Master Sword from Skyward Sword which has lost some of its temperance gained during that game.
 * Next is the Sheikah Village, where the rumors of the Interlopers is spreading.
 * Further north is Eldin Volcano where the intended first dungeon is.
 * Then just south of that in the same area is the Earth Dungeon (potential quest name: Mystery of the Mogma)
@@ -38,8 +38,7 @@
 * Light - Hylian Amber (Orange)
 
 ## Swords
-* Fighters Sword - initial sword
-* White Sword (forged with Earth, Fire, Wind) - attack x2 on all enemies
-* Master Sword (forged with Fire, Water, Forest) - attack x3 on all enemies
-* Phantom Sword (forged with Shadow, Spirit, Earth) - attack x4 on light and magic enemies, attack x2 on others
-* Light Sword (forged with Light, Spirit, Wind) - attack x4 on dark and undead enemies, attack x2 on others
+* White Sword - initial (Master Sword which has long some of its temperance from Skyward Sword)
+* Master Sword (forged with Fire, Water, Forest) - attack x2 on all enemies
+* Phantom Sword (forged with Shadow, Spirit, Earth) - attack x4 on light and magic enemies, attack x3 on others
+* Light Sword (forged with Light, Spirit, Wind) - attack x4 on dark and undead enemies, attack x3 on others
