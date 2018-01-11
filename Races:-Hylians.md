@@ -19,7 +19,7 @@ The Hylians are one of the smallest races on the Surface at the time of the Era 
   * Farmer Nayla (wife) and child Simon (male)
   * Farmer Fora (single woman)
   * Farmer Dannie (wife), Magistrate Talia (husband)
-  * Rancher Lonnie (single woman)
+  * Rancher Lonnie (wife) and Shepherd Talo (husband)
   * Groundskeeper Myra (wife) and Lumberjack Aleph (husband)
   * Apothecary Celtra [Potion Maker] (single woman)
   * Hero Link
