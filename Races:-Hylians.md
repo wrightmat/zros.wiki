@@ -16,7 +16,7 @@ The Hylians are one of the smallest races on the Surface at the time of the Era 
   * Priest Hilda (wife) and Shopkeeper Bilo (husband)
   * Virgator Jhoro Ehtern (husband) and Innkeeper Shaera (wife)
   * Miller Aerla (wife), Baker Burlon (husband), and child (female)
-  * Farmer Nayla (wife), Shepherd (husband), and child (male)
+  * Farmer Nayla (wife) and child (male)
   * Farmer Fora (single woman)
   * Farmer Dannie (wife), Magistrate Talia (husband)
   * Rancher Lonnie (single woman)
