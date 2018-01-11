@@ -40,5 +40,5 @@
 ## Swords
 * White Sword - initial (Master Sword which has long some of its temperance from Skyward Sword)
 * Master Sword (forged with Fire, Water, Forest) - attack x2 on all enemies
-* Phantom Sword (forged with Shadow, Spirit, Earth) - attack x4 on light and magic enemies, attack x3 on others
+* Shadow Sword (forged with Shadow, Spirit, Earth) - attack x4 on light and magic enemies, attack x3 on others
 * Light Sword (forged with Light, Spirit, Wind) - attack x4 on dark and undead enemies, attack x3 on others
