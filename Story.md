@@ -14,8 +14,8 @@
 
 ### Story Progression
 * Start in Hylia Settlement, the layout of which encourages the player to go north and then east through the entire settlement and to the Sheikah Village.
-  * North is the desert, which is harsh and barren at this point in the game.
-  * South is Lake Hylia and Korok Woods, which has little to do at this point.
+  * North is the desert, which is harsh and barren at this point in the game (and blocked by bushes).
+  * South is Lake Hylia and Korok Woods, which has little to do at this point (and has enemies around).
 * On the way to Sheikah Village is the Statue of the Goddess in the Eastern Hylian Field. The hero is encouraged to enter here (by whom? NPCs in Sheikah Village could reference it? require a sword to advance to any other maps?) and the White Sword is found in a pedestal in the opening room. This is the Master Sword from Skyward Sword which has lost some of its temperance gained during that game.
 * Next is the Sheikah Village, where the rumors of the Interlopers is spreading.
 * Further north is Eldin Volcano where the intended first dungeon is.
