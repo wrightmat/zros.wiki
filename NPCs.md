@@ -1,21 +1,22 @@
 # Major NPCs
 
+### Lord Torgaz Amerghin
+
+### Zelda Amerghin
+
+### Jhoro Ehtern (Virgator [Landowner])
+
+### Hilda (Priest)
+
+### Lonnie (Rancher)
 
 # Minor NPCs
 
 ## Hylians
 
-### Lord Torgaz Amerghin
-
-### Zelda Amerghin
-
 ### Meduhi (Knight)
 
-### Hilda (Priest)
-
 ### Bilo (Shopkeeper)
-
-### Jhoro Ehtern (Virgator [Landowner])
 
 ### Shaera (Innkeeper)
 
@@ -34,8 +35,6 @@
 ### Dannie (Farmer)
 
 ### Talia (Magistrate)
-
-### Lonnie (Rancher)
 
 ### Talo (Shepherd)
 
