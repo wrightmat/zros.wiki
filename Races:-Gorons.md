@@ -9,11 +9,11 @@ The Goron Village is tucked away in the peaks of Death Mountain, east of Eldin V
 * Mebo
 * Gaduk
 * Kikugro
-* Boggin
 * Dodonas
-* Riron
-* Tobomog
-* Gor Tarik
+* Innkeep Tobomog
+* Games Runner Riron
+* Bomb Shop Owner Boggin
+* Leader Gor Tarik
 
 ### Fire Temple
 The fire elemental Goron Sapphire has been housed in a large cave temple the Gorons use to pray to the Light Spirit Eldin, situated at the base of Eldin Volcano.
