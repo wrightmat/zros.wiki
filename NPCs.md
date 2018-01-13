@@ -1,3 +1,8 @@
+# Major NPCs
+
+
+# Minor NPCs
+
 ## Hylians
 
 ### Lord Torgaz Amerghin
