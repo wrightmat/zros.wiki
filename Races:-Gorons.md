@@ -4,7 +4,16 @@ Goron village is the oldest in Hyrule (being present at least in some respect du
 Caves play a special role in Goron beliefs as they are seen as entranceways to the underworld - especially sacred and dangerous places where the dead are buried and special rituals for the ancestors conducted. This means Gorons spend a lot of their time in caves since this is also where most of their rock (food) supply is harvested.
 
 ### Goron Village
-
+The Goron Village is tucked away in the peaks of Death Mountain, east of Eldin Volcano. This village has been there for quite some time, even longer than the new Surface settlements by the Hylians and Sheikah, but is not well known.
+# Population
+* Mebo
+* Gaduk
+* Kikugro
+* Boggin
+* Dodonas
+* Riron
+* Tobomog
+* Gor Tarik
 
 ### Fire Temple
 The fire elemental Goron Sapphire has been housed in a large cave temple the Gorons use to pray to the Light Spirit Eldin, situated at the base of Eldin Volcano.
