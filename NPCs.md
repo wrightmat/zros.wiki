@@ -7,7 +7,9 @@
 ### Lonnie (Rancher)
 ### Shee Mudora (Clerk/Scribe)
 ### Sheik Impa (Leader)
+### Utoh (Leader's Husband)
 ### Maz Rin (Priest)
+### Tatone (Lead Farmer)
 
 # Minor NPCs
 
@@ -58,8 +60,6 @@
 ### Kaya (Farmer)
 ### Ishto (Farmer's Husband)
 ### Joh (Child)
-### Tatone (Lead Farmer)
 ### Katha (Lead Farmer's Wife)
-### Utoh (Leader's Husband)
 ### Katosa (Warrior)
 ### Honica (Warrior)
