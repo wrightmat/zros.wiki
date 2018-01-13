@@ -2,24 +2,34 @@
 
 ### Lord Torgaz Amerghin
 * ESTP - The Doer
+* Neutral Good - "The Benefactor"
 ### Zelda Amerghin
 * ESFJ - The Caregiver
+* Lawful Good - "The Crusader"
 ### Jhoro Ehtern (Virgator [Landowner])
 * ENTJ - The Executive
+* Chaotic Neutral - "The Free Spirit"
 ### Hilda (Priest)
 * INTP - The Thinker
+* Lawful Good - "The Crusader"
 ### Lonnie (Rancher)
 * ENFP - The Inspirer
+* Neutral Good - "The Benefactor"
 ### Shee Mudora (Clerk/Scribe)
 * INFP - The Idealist
+* Chaotic Good - "The Rebel"
 ### Sheik Impa (Leader)
 * ESTJ - The Guardian
+* Neutral
 ### Utoh (Leader's Husband)
 * ENFJ - The Giver
+* Lawful Evil - "The Dominator"
 ### Maz Rin (Priest)
 * INTP - The Thinker
+* Neutral Evil - "The Malefactor"
 ### Tatone (Lead Farmer)
 * ISFJ - The Nurturer
+* Lawful Neutral - "The Judge"
 
 # Minor NPCs
 
