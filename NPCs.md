@@ -9,26 +9,29 @@
 ### Jhoro Ehtern (Virgator [Landowner])
 * ENTJ - The Executive
 * Chaotic Neutral - "The Free Spirit"
-### Hilda (Priest)
+### Hilda (Hylian Priest)
 * INTP - The Thinker
 * Lawful Good - "The Crusader"
-### Lonnie (Rancher)
+### Lonnie (Hylian Rancher)
 * ENFP - The Inspirer
 * Neutral Good - "The Benefactor"
-### Shee Mudora (Clerk/Scribe)
+### Shee Mudora (Sheikah Clerk/Scribe)
 * INFP - The Idealist
 * Chaotic Good - "The Rebel"
-### Sheik Impa (Leader)
+### Sheik Impa (Sheikah Leader)
 * ESTJ - The Guardian
 * Neutral
 ### Utoh (Leader's Husband)
 * ENFJ - The Giver
 * Lawful Evil - "The Dominator"
-### Maz Rin (Priest)
+### Maz Rin (Sheikah Priest)
 * INTP - The Thinker
 * Neutral Evil - "The Malefactor"
 ### Tatone (Lead Farmer)
 * ISFJ - The Nurturer
+* Lawful Neutral - "The Judge"
+### Gor Tarik (Goron Leader)
+* ESTJ - The Guardian
 * Lawful Neutral - "The Judge"
 
 # Minor NPCs
@@ -118,3 +121,13 @@
 ### Sah (Child)
 ### Kah (Child)
 ### Rota (Child)
+
+## Gorons
+
+### Mebo
+### Gaduk
+### Kikugro
+### Dodonas
+### Innkeep Tobomog
+### Games Runner Riron
+### Bomb Shop Owner Boggin
