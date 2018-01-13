@@ -7,6 +7,7 @@
 ### Lonnie (Rancher)
 ### Shee Mudora (Clerk/Scribe)
 ### Sheik Impa (Leader)
+### Maz Rin (Priest)
 
 # Minor NPCs
 
